@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="db-d365-dev,46898.D365CRM_DM_ETL_DEV_MASKED"
+  DTS:DTSID="{035EE19F-4E9A-4E25-BA30-52560B23C427}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=db-d365-dev,46898;Initial Catalog=D365CRM_DM_ETL_DEV_MASKED;Provider=SQLNCLI11.1;Integrated Security=SSPI;Application Name=SSIS-Package-{035EE19F-4E9A-4E25-BA30-52560B23C427}db-d365-dev,46898.D365CRM_DM_ETL_DEV_MASKED;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

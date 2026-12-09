@@ -1,0 +1,14 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="D365 DM Dev"
+  DTS:DTSID="{C7E9966E-E66B-4A0E-95C7-1A17F21E46C5}"
+  DTS:CreationName="DynamicsCRM">
+  <DTS:ObjectData>
+    <CrmConnectionManager
+      ConnectionString="AuthenticationType=OAuth;ServiceEndpoint=WebAPI;UserName=;Domain=;ServerUrl=https://insignia-dm.crm6.dynamics.com;ProxyUsername=;ProxyMode=NoProxy;ProxyServer=;ProxyServerPort=0;BypassProxyOnLocal=False;HomeRealmUri=;ApiVersion=;OAuthType=ClientCredentials;ClientAppId=eb806333-7adb-48a7-9750-073036b4dec1;TokenPath=;CertificateThumbprint=;IncludeCertificateChainInAssertion=False;AuthorizationServerUrl=;ServiceResource=;ServiceTimeout=120;RetryOnIntermittentErrors=True;IgnoreCertificateErrors=False;TimezoneConversionEngine=Auto;HttpCertificateThumbprint=;HttpCustomHeaders={}"
+      ConnectByProxy="False">
+      <ClientSecret
+        Sensitive="1" xmlns="www.microsoft.com/SqlServer/Dts">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAMqDQ2ZeiPkqg3fhFy3H7cQAAAAACAAAAAAADZgAAwAAAABAAAAAdzS3PlsMR6JTgr5s8eZfuAAAAAASAAACgAAAAEAAAAArOSQ1CNHrXeh73okGAU0aAAAAA+V0WZPrDbLjFTDXHVRYIx9W+NrOX077qDWuEQNk5xHdgruvOZESFAMYPmegv5kd9rS7tBP6tUvRRa9+OP/P7wtdMULYVyFbGrqufVbdcKgp9XpMFUx6QDx+4Ftweq2t2+guyKL7yxhyKiCArKjrYCvTtf/0l04i18t+Y0/0C7icUAAAAozdTB+2fALaxeuJMwfWAS7aGkwU=</ClientSecret>
+    </CrmConnectionManager>
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
